@@ -339,7 +339,9 @@ For example:
 
 > (a) take notes of evidence and for other purposes pertaining to the proceedings in open court or in chambers; or
 >
-> (b) communicate with external parties in all hearings in open court, provided that such use does not in any way disrupt or trivialise the proceedings.
+> (b) communicate with external parties in all hearings in open court,&#x20;
+
+provided that such use does not in any way disrupt or trivialise the proceedings.
 
 (4) The attention of Court users is also drawn to section 5 of the Administration of Justice (Protection) Act 2016.
 
