@@ -59,7 +59,7 @@ the Court will normally set aside the statutory demand if, in its opinion, on th
 
 > (a) ensure that the papers filed in support of the application are in order; and
 >
->> (b) file a checklist (called the “Creditor’s Bankruptcy Application Checklist”) in Form B48 of Appendix B of these Practice Directions at least 3 days before the date of the next hearing. The Creditor’s Bankruptcy Application Checklist is to be filed using the Electronic Filing Service as an “Other Hearing Related Request”.
+>> (b) file a checklist (called the “Creditor’s Bankruptcy Application Checklist”) in Form B43A of Appendix B of these Practice Directions at least 3 days before the date of the next hearing. The Creditor’s Bankruptcy Application Checklist is to be filed using the Electronic Filing Service as an “Other Hearing Related Request”.
 
 (3) Notwithstanding sub-paragraph (2) above, where a Creditor’s Bankruptcy Application Checklist has already been filed for a previous hearing of the application, a fresh Creditor’s Bankruptcy Application Checklist need not be filed if there is no change to the information prior to the next hearing.
 

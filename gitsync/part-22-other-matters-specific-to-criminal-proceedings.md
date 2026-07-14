@@ -2,6 +2,8 @@
 
 > 165\. Judge Case Conference Checklist for criminal trials in the General Division
 >
+> 165AA. Sexual Offences Case Conference Checklist for sexual offence trials in the General Division)
+>
 > 165A. Affidavit in support of criminal motion for extension of time to lodge notice of appeal or petition of appeal
 >
 > 166\. Affidavit in support of an application for permission under section 394H of the Criminal Procedure Code 2010
@@ -19,6 +21,25 @@
 (1) For every criminal case in the General Division that is scheduled for a Judge Case Conference before trial, unless the Defence has indicated that the accused wishes to plead guilty or the Court otherwise directs, the Prosecution and the Defence must each file, at least 7 days before the date of the Judge Case Conference, a Checklist (called the “Judge Case Conference Checklist”) in Form B44 of Appendix B of these Practice Directions.
 
 (2) Where the accused is not legally represented, the Registry will arrange, at least 4 weeks before the date of the Judge Case Conference, for a copy of the Judge Case Conference Checklist to be sent to, or collected by, the accused.
+
+### 165AA. Sexual Offences Case Conference Checklist for sexual offence trials in the General Division <a href="#id-166-affidavit-in-support-of-an-application-for-permission-under-section-394h-of-the-criminal-procedu" id="id-166-affidavit-in-support-of-an-application-for-permission-under-section-394h-of-the-criminal-procedu"></a>
+
+(1) This paragraph applies to all sexual offence cases in the General Division proceeding to trial.
+
+(2) The Prosecution and the Defence must file a checklist (called the “Sexual Offences Case Conference Checklist”) in Form B44AA of Appendix B of these Practice Directions. Where the accused is legally represented, a single Sexual Offences Case Conference Checklist must be jointly completed and filed by the parties (“Joint Checklist”), unless otherwise directed by the Court.
+
+(3) Unless otherwise directed by the Court:
+
+> (a) The Sexual Offences Case Conference Checklists or the Joint Checklist (as the case may be) must be filed at least 7 days before the date of the Registrar’s Case Conference where confirmed trial dates are to be given.
+>
+>> \
+> (b) Updated Sexual Offences Case Conference Checklists or an updated Joint Checklist (as the case may be) must be filed at least 7 days before the date of the Judge Case Conference.
+
+(4) Unless otherwise directed by the Court, where the accused is not legally represented, the Registry will arrange, at least 4 weeks before the date mentioned at sub-paragraph (3)(a) above, for a copy of the Sexual Offences Case Conference Checklist to be sent to, or collected by, the accused.
+
+(5) The Sexual Offences Case Conference Checklists or the Joint Checklist (as the case may be) are meant for case management purposes only and parties are not to seek to admit them as evidence at trial.
+
+(6) To avoid doubt, where this paragraph applies, the requirements under paragraph 165 of these Practice Directions do not apply.
 
 ### 165A. Affidavit in support of criminal motion for extension of time to lodge notice of appeal or petition of appeal <a href="#id-165-judge-case-conference-checklist-for-criminal-trials-in-the-general-division" id="id-165-judge-case-conference-checklist-for-criminal-trials-in-the-general-division"></a>
 

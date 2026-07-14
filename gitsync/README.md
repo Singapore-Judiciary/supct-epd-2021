@@ -1,5 +1,5 @@
 ---
-description: 'LAST UPDATED: 1 JUNE 2026'
+description: 'LAST UPDATED: 15 JULY 2026'
 ---
 
 # Supreme Court Practice Directions 2021
