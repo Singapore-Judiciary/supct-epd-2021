@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Supreme Court Practice Directions 2021
+  structure:
+    - type: space
+      key: space-1
+      title: Supreme Court Practice Directions 2021
+      path: supreme-court-practice-directions-2021
+      default: true
+      content:
+        directory: ./supreme-court-practice-directions-2021
