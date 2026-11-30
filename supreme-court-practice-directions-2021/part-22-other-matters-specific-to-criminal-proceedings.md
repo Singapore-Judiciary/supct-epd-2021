@@ -128,25 +128,22 @@ Where the Court of Appeal orders further written submissions to be filed for any
 
 ### 168A. Submissions by leading and junior assisting counsel in appeals under this Part <a href="#id-168-further-written-submissions-for-criminal-matters-before-the-court-of-appeal" id="id-168-further-written-submissions-for-criminal-matters-before-the-court-of-appeal"></a>
 
-(1)&#x20;Notwithstanding the provisions of paragraph 96 of these Practice Directions, in the event that a party is represented by more than one counsel in the conduct of appeals under this Part, junior assisting counsel are ordinarily expected to make part of the submissions at any oral hearing.&#x20;
+(1) Notwithstanding the provisions of paragraph 96 of these Practice Directions, in the event that a party is represented by more than one counsel in the conduct of appeals under this Part, junior assisting counsel are ordinarily expected to make part of the submissions at any oral hearing.
 
-(2)&#x20;Lead counsel is to inform the Court at the start of the oral hearing which issues would be addressed by the lead counsel or the junior assisting counsel.
+(2) Lead counsel is to inform the Court at the start of the oral hearing which issues would be addressed by the lead counsel or the junior assisting counsel.
 
-(3)&#x20;Unless otherwise directed by the Court,
+(3) Unless otherwise directed by the Court,
 
-> (a)> &#x20;counsel should ensure that he or she confines himself or herself to the issues to be addressed and that there is no overlap in the issues being dealt with by different counsel for the same party; and
+> (a) counsel should ensure that he or she confines himself or herself to the issues to be addressed and that there is no overlap in the issues being dealt with by different counsel for the same party; and
 >
-> (b)> &#x20;counsel must not repeat, clarify or expand on any submissions that have been made by another counsel for the same party.
+>> \
+> (b) counsel must not repeat, clarify or expand on any submissions that have been made by another counsel for the same party.
 
-(4)&#x20;Nothing in this paragraph detracts from the responsibility of lead counsel to ensure that all counsel making submissions are adequately supervised and able to handle the tasks assigned to them.
+(4) Nothing in this paragraph detracts from the responsibility of lead counsel to ensure that all counsel making submissions are adequately supervised and able to handle the tasks assigned to them.
 
 ### 168B. Discharging, changing or ceasing to act as counsel <a href="#id-168-further-written-submissions-for-criminal-matters-before-the-court-of-appeal" id="id-168-further-written-submissions-for-criminal-matters-before-the-court-of-appeal"></a>
 
-(1) This paragraph applies to:
-
-> (a) all pending criminal matters before the Court of Appeal; and
->
->> (b) all pending criminal matters before the General Division heard in the exercise of the General Division’s appellate or revisionary criminal jurisdiction.
+(1) This paragraph applies to all pending criminal matters before the Court of Appeal and the General Division.
 
 (2) For all pending matters to which this paragraph applies, permission of the Court of Appeal or the General Division (as the case may be) must be obtained if:
 
@@ -169,3 +166,11 @@ Where the Court of Appeal orders further written submissions to be filed for any
 > (d) if the party or any new counsel wishes to make a request for the refixing of the hearing or for an extension of the timelines for the filing of any court documents, the reasons for the request and the opposing party’s position on the request.
 
 (5) If permission is required under sub-paragraph (2), any document or notice filed by a party will not operate as an effective discharge, change or withdrawal of counsel (as the case may be) until such permission is obtained.
+
+(6) To avoid doubt, if the accused is involved in two or more pending criminal matters before the Court of Appeal, the General Division (including proceedings on a holding charge that is triable in the General Division), or the State Courts:
+
+> (a) a separate request for permission must be made in each criminal matter where permission is being requested for the discharge, change or withdrawal of counsel;
+>
+> (b) each request for permission is subject to the requirements under this paragraph of the Supreme Court Practice Directions 2021 or Practice Direction 110D of the State Courts Practice Directions 2021 (as the case may be); and
+>
+> (c) each request for permission must state whether permission is being requested for the discharge, change or withdrawal of counsel in all the criminal matters or only in the criminal matter before the Court to which the request for permission is made.
